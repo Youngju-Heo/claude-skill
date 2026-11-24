@@ -164,6 +164,7 @@ Claude Code는 작업 디렉토리 하위의 `.claude/skills/`도 인식합니�
 {프로젝트 루트}/.claude/rules/
 ├── code-common.md   # paths 없음 → 항상 로드 (언어 공통: 로그는 영어 등)
 ├── python.md        # paths: "**/*.py" → Python 파일 작업 시만 로드
+├── rust.md          # paths: "**/*.rs", "**/Cargo.toml" → Rust 파일 작업 시만 로드
 └── typescript.md    # paths: "**/*.{ts,tsx}" → TS 파일 작업 시만 로드
 ```
 
@@ -197,7 +198,7 @@ ln -s ~/shared-claude-rules .claude/rules/shared
 
 ### 작성 시 주의
 
-- 동봉된 python.md / typescript.md의 규칙은 **예시**입니다. 팀 컨벤션에
+- 동봉된 python.md / rust.md / typescript.md의 규칙은 **예시**입니다. 팀 컨벤션에
   맞게 수정하고, 쓰지 않는 언어 파일은 삭제하세요. 다른 언어는 같은
   형식으로 추가하면 됩니다(예: go.md에 `paths: "**/*.go"`).
 - 생태계 표준(PEP 8, camelCase 등)과 동일한 규칙은 삭제하세요. 모델이

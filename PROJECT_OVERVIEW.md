@@ -27,6 +27,7 @@ claude-skill/
     └── rules/
         ├── code-common.md     # 언어 공통 규칙 — paths 없음, 항상 로드
         ├── python.md          # Python 규칙 — **/*.py 작업 시 로드
+        ├── rust.md            # Rust 안전 코드 규칙 — **/*.rs, **/Cargo.toml 작업 시 로드
         └── typescript.md      # TypeScript 규칙 — **/*.{ts,tsx} 작업 시 로드
 ```
 
