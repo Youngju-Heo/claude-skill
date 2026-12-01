@@ -104,5 +104,6 @@ Azure DevOps 일감 작업은 사용자가
 ## 9. 언어별 규칙 참조
 
 - Python 파일을 다루기 전에 `.agents/rules/python.md`, TypeScript/TSX 파일을 다루기 전에 `.agents/rules/typescript.md`를 읽는다.
+- Rust 파일(`*.rs`) 또는 `Cargo.toml`을 다루기 전에 `.agents/rules/rust.md`를 읽는다.
 - `.agents/rules/`는 자동 주입 기능이 아니라 명시적으로 참조하는 문서 보관 위치다.
 - 기본 응답은 한국어로 작성한다.

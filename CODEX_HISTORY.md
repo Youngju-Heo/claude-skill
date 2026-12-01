@@ -5,6 +5,12 @@ Codex용 지침·스킬·설정 및 관련 문서의 변경사항을 최신 날�
 
 ## 2026-12-01
 
+### Codex 배포용 Rust 규칙 템플릿 추가
+
+- Claude Rust 규칙 본문을 `.agents/rules/rust.md`에 보존하고, Claude 전용 paths 메타데이터는 제외했다.
+- 배포용 `.codex/AGENTS.md`에서 Rust 파일과 Cargo.toml 작업 전에 규칙을 읽도록 지정하고 설치·구성 안내를 갱신했다. 사용자 환경에 설치하는 작업은 포함하지 않는다.
+- 관련 파일: `.agents/rules/rust.md`, `.codex/AGENTS.md`, `README.md`, `PROJECT_OVERVIEW.md`, `CODEX-SETUP.md`.
+
 ### Codex의 질문 기준과 개발 워크플로 적용 범위 조정
 
 - 사소한 결정으로 작업이 중단되지 않도록 코드와 문서를 먼저 확인하고, 결과에 영향이 크거나 되돌리기 어려운 결정이 남으면 질문하도록 했다.

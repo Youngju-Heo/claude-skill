@@ -78,7 +78,7 @@ plan2027-workflow도 전역 배치를 권장한다(devops-workflow 불필요, `g
 - .codex/AGENTS.md: 대상 프로젝트에 배포할 공통 판단 원칙, 한국어 정책, 언어별 규칙 참조. 새 기능·Work Item 기반 작업에 개발 워크플로를 적용하며 범위와 기대 결과가 명확한 단순 수정은 바로 처리한다.
 - .agents/skills/dev-workflow/: Claude 원본과 동일한 경량·전체 경로의 승인·브랜치·커밋·문서 규칙. 실행 방법은 Codex에 맞추며 단계별 Sol 모델·추론 수준과 디버깅·반복 해결 실패 시 전환 기준을 적용.
 - .agents/skills/devops-workflow/: 명시적 호출 전용 Azure DevOps 절차. 원본 REST 헬퍼를 함께 제공.
-- .agents/rules/: AGENTS.md가 조건부로 읽는 Python·TypeScript 규칙.
+- .agents/rules/: AGENTS.md가 조건부로 읽는 Python·Rust·TypeScript 규칙.
 - CODEX-SETUP.md: 복사 방법, 호출 예, Azure 준비, 원본과의 차이점.
 - CODEX_HISTORY.md: Codex용 지침·스킬·설정 및 관련 문서의 날짜별 변경 이력.
 

@@ -76,13 +76,14 @@ Codex 앱을 사용하는 경우 클라이언트 안에서 다음 순서로 설�
 
 ### 언어별 규칙의 위치 선택
 
-**방식 A — 규칙은 프로젝트별 유지:** 각 프로젝트에 `.agents/rules/`만 복사한다. Python·TypeScript 규칙을 읽으라는 지시는 해당 프로젝트의 AGENTS.md에 둔다. 공통 AGENTS.md에서는 기존 상대 경로 참조를 제거한다. 팀별 규칙이 다를 때 권장한다.
+**방식 A — 규칙은 프로젝트별 유지:** 각 프로젝트에 `.agents/rules/`만 복사한다. Python·Rust·TypeScript 규칙을 읽으라는 지시는 해당 프로젝트의 AGENTS.md에 둔다. 공통 AGENTS.md에서는 기존 상대 경로 참조를 제거한다. 팀별 규칙이 다를 때 권장한다.
 
 **방식 B — 규칙까지 공통 관리:** 저장소의 `.agents/rules/`를 `%USERPROFILE%\.agents\rules\`로 복사하고, 공통 AGENTS.md의 규칙 참조를 사용자 홈 기준으로 바꾼다. 예:
 
 ```markdown
 - Python 파일 수정 전 사용자 홈의 .agents/rules/python.md를 읽는다.
 - TypeScript/TSX 파일 수정 전 사용자 홈의 .agents/rules/typescript.md를 읽는다.
+- Rust 파일 또는 Cargo.toml 수정 전 사용자 홈의 .agents/rules/rust.md를 읽는다.
 - 이 경로는 프로젝트 기준이 아니라 사용자 홈 기준으로 해석한다.
 - 프로젝트 AGENTS.md의 명시적인 언어 규칙과 기존 도구 설정을 우선한다.
 ```
